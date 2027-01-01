@@ -44,7 +44,7 @@ fastapi==0.141.1
     #   google-adk
 google-adk==2.1.0
     # via -r requirements.in
-google-auth==2.62.0
+google-auth[pyopenssl,requests]==2.62.0
     # via
     #   google-adk
     #   google-genai
@@ -106,7 +106,7 @@ pydantic==2.14.2
     #   google-genai
 pydantic-core==2.50.2
     # via pydantic
-python-dotenv==1.2.4
+python-dotenv==1.2.5
     # via
     #   -r requirements.in
     #   google-adk
@@ -165,7 +165,7 @@ tzlocal==5.4.5
     # via google-adk
 urllib3==2.8.0
     # via requests
-uvicorn==0.54.0
+uvicorn[standard]==0.54.0
     # via
     #   -r requirements.in
     #   google-adk
